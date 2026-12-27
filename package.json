@@ -1,0 +1,23 @@
+{
+  "name": "animasi-voxel-kecanduan-hp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts VoxelStory out/animasi-voxel-kecanduan-hp.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.288",
+    "@remotion/three": "4.0.288",
+    "@remotion/media-utils": "4.0.288",
+    "remotion": "4.0.288",
+    "three": "0.181.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.8",
+    "@types/three": "0.181.0",
+    "typescript": "5.7.3"
+  }
+}
